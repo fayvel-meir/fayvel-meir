@@ -15,4 +15,6 @@ $$\huge{{\color{#8A6A99}C}{\color{#886492}+}{\color{#865F8B}H}\ {\color{#845985}
 
 $$\huge{{\color{#64041F}E}{\color{#670B28}N}{\color{#691330}F}{\color{#6C1A39}J}\ {\color{#6F2142}S}{\color{#72284B}o}{\color{#743053}/}{\color{#77375C}s}{\color{#7A3E65}x}{\color{#7C466D}2}{\color{#7F4D76}w}{\color{#82547F}1}\ {\color{#855B88}2}{\color{#876390}8}{\color{#8A6A99}5}}$$
 
+<img src="https://komarev.com/ghpvc/?username=fayvel-meir&style=for-the-badge&color=6f1e3b&label=HEAVEN_SAYS" alt="Profile Views"/>
+
 <br clear="right" />
