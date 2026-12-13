@@ -17,5 +17,7 @@ $$\huge{{\color{#64041F}E}{\color{#670B28}N}{\color{#691330}F}{\color{#6C1A39}J}
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=fayvel-meir&style=for-the-badge&color=6f1e3b&label=HEAVEN_SAYS" alt="Profile Views"/>
  </p>
- 
+ <p align="center">
+  $$\huge{{\color{#64041F}E}{\color{#6A1533}I}{\color{#712648}E}\ {\color{#77375C}V}{\color{#7D4870}E}{\color{#845985}L}{\color{#8A6A99}F}}$$
+  </p>
 <br clear="right" />
