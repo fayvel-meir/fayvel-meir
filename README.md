@@ -22,7 +22,6 @@ $$\huge{{\color{#64041F}E}{\color{#670B28}N}{\color{#691330}F}{\color{#6C1A39}J}
   </p>
   
 $$\huge{{\color{#64041F}m}{\color{#650622}a}{\color{#660824}i}{\color{#660A26}n}\ {\color{#670C29}f}{\color{#680E2C}d}\ {\color{#6A1230}i}{\color{#6A1533}d}{\color{#6B1736}v}{\color{#6C1938}\text{,}}\ {\color{#6D1B3A}c}{\color{#6D1D3D}r}{\color{#6E1F40}k}}$$
-
 $$\huge{{\color{#6F2142}a}{\color{#702344}n}{\color{#712547}d}\ {\color{#72274A}r}{\color{#72294C}e}{\color{#732B4E}v}{\color{#742D51}e}{\color{#743054}r}{\color{#753256}s}{\color{#763458}e}{\color{#77365B}\text{:}}{\color{#78385E}1}{\color{#783A60}9}{\color{#793C62}9}{\color{#7A3E65}9}}$$
 
 
